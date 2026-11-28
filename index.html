@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予約のご案内</title>
+  <style>
+    body { margin: 0; background: #f4f7fb; color: #243247; font-family: "Meiryo", sans-serif; }
+    main { max-width: 640px; margin: 64px auto; padding: 40px; background: white; border-radius: 20px; box-shadow: 0 8px 32px #24324714; }
+    .tag { color: #51677b; font-size: 14px; }
+    h1 { margin-top: 16px; font-size: 32px; }
+    p { line-height: 1.9; }
+    button { margin-top: 20px; padding: 16px 28px; border: 0; border-radius: 10px; background: #2563eb; color: white; font: inherit; font-weight: bold; cursor: pointer; }
+    button:hover { filter: brightness(0.92); }
+    button:focus-visible { outline: 3px solid #142a45; outline-offset: 4px; }
+    #result { min-height: 30px; font-weight: bold; }
+    .note { margin-top: 28px; color: #5c6877; font-size: 13px; }
+    @media (max-width: 760px) { main { margin: 24px 16px; padding: 24px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">GitHubとAIの練習用ページ</span>
+    <h1>予約のご案内</h1>
+    <p>ご希望の日時を確認して、お申し込みください。</p>
+    <button id="reserve" type="button">予約する</button>
+    <p id="result" role="status"></p>
+    <p class="note">これは練習画面です。実際の予約や情報の送信は行いません。</p>
+  </main>
+  <script>
+    document.getElementById('reserve').addEventListener('click', function () {
+      document.getElementById('result').textContent = '練習ボタンを押しました。予約は送信されていません。';
+    });
+  </script>
+</body>
+</html>
